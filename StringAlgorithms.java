@@ -6,6 +6,11 @@ public class StringAlgorithms {
      * a String where each character is placed on its own line.
      */
     public static String printCharacters(String word) {
+    
+         for (int i = 0 ; i <= word.length() - 1 ; i++) {
+         System.out.println(word.substring(i, i +1));
+      }
+
         // TODO: Implement this method
         return "";
     }
@@ -17,6 +22,11 @@ public class StringAlgorithms {
      * a new String with the characters reversed.
      */
     public static String reverseWord(String word) {
+    
+         for (int p = word.length() - 1; p >= 0; i--) {
+         System.out.print(word.substring(i, i +1));
+      }
+      
         // TODO: Implement this method
         return "";
     }
